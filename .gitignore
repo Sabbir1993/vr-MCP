@@ -1,0 +1,8 @@
+/dist
+/node_modules
+.env
+*.pem
+.cache
+.vscode
+.agent
+package-lock.json
