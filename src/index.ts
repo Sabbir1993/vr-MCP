@@ -12,7 +12,7 @@ async function main() {
   registerTools(server);
 
   // Set the port you want the server to listen on
-  const PORT = process.env.PORT || 3000;
+  const PORT = 3002;
 
   const app = express();
   
